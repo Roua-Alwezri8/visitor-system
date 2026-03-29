@@ -1,0 +1,67 @@
+@media print {
+
+  body {
+    background: white !important;
+  }
+
+  /* نخفي كل شي */
+  body * {
+    visibility: hidden;
+  }
+
+  /* نظهر فقط منطقة الطباعة */
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: white;
+    font-size: 14px;
+  }
+
+  /* عنوان التقرير */
+  .print-title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: black;
+  }
+
+  /* الجدول */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  th {
+    background: #f2f2f2 !important;
+    color: black !important;
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+    font-weight: bold;
+  }
+
+  td {
+    border: 1px solid #444;
+    padding: 7px;
+    text-align: center;
+  }
+
+  /* نخفي زر الطباعة */
+  .print-btn,
+  .print-bar {
+    display: none !important;
+  }
+
+  /* نزيل الهيدر */
+  header, nav {
+    display: none !important;
+  }
+}

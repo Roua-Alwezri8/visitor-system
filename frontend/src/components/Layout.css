@@ -1,0 +1,32 @@
+.app-header {
+  height: 56px;
+  background: linear-gradient(135deg, #003366, #0b2a4a);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-weight: 600;
+}
+
+.app-header button {
+  background: #ffffff;
+  color: #003366;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.app-page {
+  min-height: calc(100vh - 56px);
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.app-content {
+  width: 100%;
+  max-width: 900px;
+}
